@@ -1,0 +1,6 @@
+{
+  "name": "LumenGLB",
+  "description": "Interactive 3D GLB studio editor for lighting, shadows, ambient occlusion, and animation with embedded GLB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
